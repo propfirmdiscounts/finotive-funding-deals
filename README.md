@@ -26,7 +26,7 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 25%
 ## Latest Finotive Funding deal: 65% Off Every Account
 
 - Published: 2026-11-23
-- Offer ends: 2026-12-04 17:59
+- Offer ends: 2026-12-04 17:59 (ended)
 - Offer: 65% off
 - Event: Black Friday
 - Scope: Challenge Accounts, Instant Funding Accounts, Pro Accounts
@@ -45,7 +45,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Finotive Funding deal?**
 
-**65% Off Every Account** — published 2026-11-23. Offer ends: 2026-12-04 17:59. The offer is 65% off.
+**65% Off Every Account** — published 2026-11-23. Offer ends: 2026-12-04 17:59 (ended). The offer is 65% off.
 
 ---
 
@@ -57,7 +57,7 @@ Total deals tracked: **62**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-23 | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
+| 2026-11-23 | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
 | 2026-11-17 | Finotive Funding: Launch Week PS5 Draw | Prize Draw | 2026-11-23 13:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/) |
 | 2026-11-06 | Finotive Funding: Back to Roots Sale 50% Off Everything | 50% off | 2026-11-10 17:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-back-to-roots-sale-50-off/) |
 | 2026-10-31 | Finotive Funding: 65% off every account, every type and size | 65% off | 2026-11-02 17:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account/) |
