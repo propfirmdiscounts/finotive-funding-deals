@@ -1,6 +1,6 @@
 # Finotive Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Finotive Funding discount code is PFDC — 25% OFF, which can be applied on the checkout page anytime. The newest is "65% Off Every Account Type This Christmas".
+As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "65% Off Every Account Type This Christmas".
 
 > Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity.
 > We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits.
@@ -13,10 +13,10 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 25%
 > — Finotive Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/finotivefunding.com)
 
 - Code: PFDC
-- Discount: 25% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
+- Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-23
-- Trustpilot: [3.4/5 (1096 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
+- Last deal published: 2026-12-07
+- Trustpilot: [3.4/5 (1104 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
 - GitHub repository: [Finotive Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/finotive-funding-deals)
 - Activate: [Activate Finotive Funding Discount Code](https://propfirmdiscount.com/go/finotivefunding)
 - Firm page: [Finotive Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/finotive-funding/)
@@ -37,7 +37,7 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 25%
 
 **What is the Finotive Funding discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 25% off Finotive Funding challenges and accounts.
+PFDC. It is verified by PropFirmDiscount.com and takes 65% off Finotive Funding challenges and accounts.
 
 **Does the Finotive Funding discount code expire?**
 
