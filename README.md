@@ -1,6 +1,6 @@
 # Finotive Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "65% Off Every Account Type This Christmas".
+As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "Holiday 65% Off Every Account".
 
 > Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity.
 > We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits.
@@ -15,7 +15,7 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 65%
 - Code: PFDC
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-07
+- Last deal published: 2026-12-14
 - Trustpilot: [3.4/5 (1111 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
 - GitHub repository: [Finotive Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/finotive-funding-deals)
 - Activate: [Activate Finotive Funding Discount Code](https://propfirmdiscount.com/go/finotivefunding)
@@ -23,15 +23,14 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 65%
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Finotive Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Finotive Funding deal: 65% Off Every Account Type This Christmas
+## Latest Finotive Funding deal: Holiday 65% Off Every Account
 
-- Published: 2026-12-07
-- Offer ends: 2026-12-23 17:59
+- Published: 2026-12-14
+- Offer ends: 2026-12-23 23:59
 - Offer: 65% off
-- Event: Christmas
-- Scope: All Account Types, All Plans And Sizes, Including Pro, Instant Funding And Challenge Accounts
+- Scope: Instant Funding, Challenge, Pro, Solo Fx, All Accounts, Funding Up To 200K
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Finotive Funding Deal Page](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/)
+- Deal page: [Finotive Funding Deal Page](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/)
 
 ## Finotive Funding Discount Code & Deals History FAQ
 
@@ -45,18 +44,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Finotive Funding deal?**
 
-**65% Off Every Account Type This Christmas** — published 2026-12-07. Offer ends: 2026-12-23 17:59. The offer is 65% off.
+**Holiday 65% Off Every Account** — published 2026-12-14. Offer ends: 2026-12-23 23:59. The offer is 65% off.
 
 ---
 
 ## Finotive Funding Deals History
 
-Total deals tracked: **63**
+Total deals tracked: **64**
 
-### 2026 (37 deals)
+### 2026 (38 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-14 | Finotive Funding: Holiday 65% Off Every Account | 65% off | 2026-12-23 23:59 | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/) |
 | 2026-12-07 | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
 | 2026-11-23 | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
 | 2026-11-17 | Finotive Funding: Launch Week PS5 Draw | Prize Draw | 2026-11-23 13:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/) |

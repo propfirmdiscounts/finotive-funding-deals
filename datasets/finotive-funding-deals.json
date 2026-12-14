@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13829,
+    "title": "Holiday 65% Off Every Account",
+    "offer_type": "coupon",
+    "discount_value": "65%",
+    "scope": [
+      "Instant Funding, Challenge, Pro, Solo Fx, All Accounts, Funding Up To 200K"
+    ],
+    "date_published": "2026-12-14",
+    "date_exp": "2026-12-23 23:59",
+    "event": null,
+    "last_verified": "2026-12-14",
+    "post_url": "https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/",
+    "prop_firm": "Finotive Funding",
+    "prop_firm_slug": "finotive-funding",
+    "standing_code": "PFDC",
+    "standing_discount": "65%",
+    "activation_link": "https://propfirmdiscount.com/go/finotivefunding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-funding/"
+  },
+  {
     "deal_id": 13635,
     "title": "65% Off Every Account Type This Christmas",
     "offer_type": "coupon",
