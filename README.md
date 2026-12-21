@@ -2,7 +2,13 @@
 
 As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "Holiday 65% Off Every Account".
 
-> Finotive Funding's full Forex/CFD range is profiled here with company information, contact details and trader reviews above official regular fees by account type and size. One-stage and two-stage Challenge accounts, Instant Funding Standard and Lite, Finotive Pro routes and the 2 Step Solo FX evaluation each carry static drawdown, profit target, consistency, profit split and payout rules worth comparing before paying an entry fee. Current deals and discount codes are listed on the separate Finotive Funding deals page.
+> Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity.
+> We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits.
+> Our mission is simple — to build the fairest, most transparent, and most flexible funding model in the industry.
+> With static drawdown, on-demand payouts, no hidden rules, and weekly withdrawals, we’ve redefined what traders can expect from a prop firm.
+> Since 2021, Finotive Funding has paid out millions of dollars to traders worldwide and continues to lead the way in technology, transparency, and trader support.
+> Every account is supported by our in-house dashboard, advanced risk tools, and a dedicated global team that genuinely cares about trader success.
+> Trade fairly. Trade freely. Trade Finotive.
 >
 > — Finotive Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/finotivefunding.com)
 
@@ -10,7 +16,7 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 65%
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-14
-- Trustpilot: [3.3/5 (1118 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
+- Trustpilot: [3.3/5 (1120 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
 - GitHub repository: [Finotive Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/finotive-funding-deals)
 - Activate: [Activate Finotive Funding Discount Code](https://propfirmdiscount.com/go/finotivefunding)
 - Firm page: [Finotive Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/finotive-funding/)
