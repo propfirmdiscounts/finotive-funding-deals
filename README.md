@@ -57,7 +57,7 @@ Total deals tracked: **64**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-14 | Finotive Funding: Holiday 65% Off Every Account | 65% off | 2026-12-23 23:59 | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/) |
-| 2026-12-07 | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
+| 2026-12-07 | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
 | 2026-11-23 | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
 | 2026-11-17 | Finotive Funding: Launch Week PS5 Draw | Prize Draw | 2026-11-23 13:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-launch-week-ps5-gta-vi-draw/) |
 | 2026-11-06 | Finotive Funding: Back to Roots Sale 50% Off Everything | 50% off | 2026-11-10 17:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-back-to-roots-sale-50-off/) |
