@@ -1,6 +1,6 @@
 # Finotive Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "Holiday 65% Off Every Account".
+As of December 2026, the verified Finotive Funding discount code is PFDC — 65% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 65% Off Every Account".
 
 > Finotive Funding is a next-generation proprietary trading firm built for serious traders who want real opportunity.
 > We provide funded trading accounts where traders can prove their skills, access real capital, and keep up to 100% of their profits.
@@ -15,22 +15,23 @@ As of December 2026, the verified Finotive Funding discount code is PFDC — 65%
 - Code: PFDC
 - Discount: 65% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-14
-- Trustpilot: [3.3/5 (1120 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
+- Last deal published: 2026-12-24
+- Trustpilot: [3.3/5 (1126 reviews)](https://www.trustpilot.com/review/finotivefunding.com)
 - GitHub repository: [Finotive Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/finotive-funding-deals)
 - Activate: [Activate Finotive Funding Discount Code](https://propfirmdiscount.com/go/finotivefunding)
 - Firm page: [Finotive Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/finotive-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Finotive Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Finotive Funding deal: Holiday 65% Off Every Account
+## Latest Finotive Funding deal: Christmas 65% Off Every Account
 
-- Published: 2026-12-14
-- Offer ends: 2026-12-23 23:59 (ended)
+- Published: 2026-12-24
+- Offer ends: 2027-01-01
 - Offer: 65% off
-- Scope: Instant Funding, Challenge, Pro, Solo Fx, All Accounts, Funding Up To 200K
+- Event: Christmas
+- Scope: Instant, Challenge And Pro Accounts, Christmas Window
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Finotive Funding Deal Page](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/)
+- Deal page: [Finotive Funding Deal Page](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/)
 
 ## Finotive Funding Discount Code & Deals History FAQ
 
@@ -44,18 +45,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Finotive Funding deal?**
 
-**Holiday 65% Off Every Account** — published 2026-12-14. Offer ends: 2026-12-23 23:59 (ended). The offer is 65% off.
+**Christmas 65% Off Every Account** — published 2026-12-24. Offer ends: 2027-01-01. The offer is 65% off.
 
 ---
 
 ## Finotive Funding Deals History
 
-Total deals tracked: **64**
+Total deals tracked: **65**
 
-### 2026 (38 deals)
+### 2026 (39 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-24 | Finotive Funding: Christmas 65% Off Every Account | 65% off | 2027-01-01 | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-christmas-65-off-every-account/) |
 | 2026-12-14 | Finotive Funding: Holiday 65% Off Every Account | 65% off | 2026-12-23 23:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-holiday-65-off-every-account/) |
 | 2026-12-07 | Finotive Funding: 65% Off Every Account Type This Christmas | 65% off | 2026-12-23 17:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-christmas/) |
 | 2026-11-23 | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
